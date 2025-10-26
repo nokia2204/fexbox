@@ -1,0 +1,208 @@
+
+.cart-icon{
+    color: rgb(212, 218, 230);
+}
+body {
+    object-fit: cover;
+background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCk2NDjXm1FD29P6TA3MkI_LXh2VC6LgH9IQ&s)
+
+}
+section{
+    width: 100%;
+}
+.logo{
+    color: rgb(255, 0, 98);
+    font-size: 25px;
+    font-weight: bold;
+}
+header{
+    display: flex;
+    background-color: rgb(45, 44, 44);
+    padding: 1px;
+   justify-content: space-around;
+   align-items: center;
+   
+
+
+}
+.IA{
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(https://img.freepik.com/premium-vector/web-design-landing-page-online-shop-template_702967-3.jpg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.content{
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 20px solid rgb(254, 251, 251);
+}
+.menu{
+   
+    text-align: center;
+}
+
+.container{
+   display: flex;
+   justify-content: space-around;
+}
+
+    
+
+   
+  
+  
+
+
+
+.contacte{
+    color: white;
+    justify-content: space-evenly
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.row{
+    color: whitesmoke;
+    text-align: center;
+    margin-top: 200px;
+}
+.row h1{
+    font-size: 60px;
+    color: royalblue;
+}
+.row p{
+    font-size: 60px;
+    color: blue;
+}
+.navbar-section{
+ 
+    display: flex;
+    list-style: none;
+    gap: 20px;
+   
+    
+    
+}
+.navbar-section li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    
+    
+    
+    
+
+}
+.navbar-section li{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;    
+    font-weight: bold;
+    flex-direction: row;
+}
+.bt{
+    background-color: rgb(255, 0, 98);
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 19px;
+
+    
+    
+}
+.dit{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+
+}
+.dit:hover{
+    background-color: blue;
+    color: white;
+    transition: 0.5s;
+    border-radius: 5px;
+    
+
+}
+.gomycode{
+    color: crimson;
+    background-image: none ;
+}
+.html{ 
+    display: flex;
+  
+}
+.dit{
+   margin: 10px;
+}
+header{
+    padding: 20px;
+
+}
+.shop{
+    margin: 20px;
+}
+.jpg{
+    display: flex;
+    justify-content: center;
+}
+.form-contact{
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: rgb(250, 250, 250);
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.4);
+    padding: 30px;
+}
+
+form{
+    margin: 0 auto;
+    text-align: center;
+}
+.good{
+    font-size: 19px;
+    font-weight: bold;
+    color: maroon;
+}
+.web{
+    width: 209px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin: 20px;
+   
+
+}
+.form{
+    font-size:30px;
+    font-weight: bold;
+    
+}
+.hub{
+    width: 200px;
+    height: 100px;
+}
+.footy{
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color:rgb(45, 44, 44); 
+    margin-top: 50px;
+}
+
+
+
